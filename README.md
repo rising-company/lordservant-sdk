@@ -9,7 +9,7 @@ Web Crypto do: Node 18+, Deno, Bun, browsers and Workers.
 ```sh
 npm install github:rising-company/lordservant-sdk
 # or a fixed version
-npm install github:rising-company/lordservant-sdk#v0.1.0
+npm install github:rising-company/lordservant-sdk#v0.1.2
 ```
 
 Or copy the single file: `curl -O https://lordservant.org/developers/lordservant-sdk.ts`.
@@ -45,7 +45,7 @@ Errors from the API are thrown as `LordServantError`, with the HTTP `status` and
 ```sh
 npm install
 npm test        # vitest
-npm run build   # dist/: ESM JavaScript and type definitions, committed so installs from GitHub need no build
+npm run compile # dist/: ESM JavaScript and type definitions, committed so installs from GitHub need no build
 ```
 
 This repository is published from the Lord Servant monorepo; open issues here.
