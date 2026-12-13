@@ -1,6 +1,6 @@
 {
   "name": "@lordservant/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A small typed client for the Lord Servant API, and webhook verification.",
   "license": "MIT",
   "type": "module",
@@ -24,7 +24,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "compile": "tsc -p tsconfig.build.json",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
